@@ -1,0 +1,4 @@
+interface:
+  display_name: "Native Speaker Coach"
+  short_description: "Personal English fluency coach"
+  default_prompt: "Use $native-speaker-coach to assess my English and build a 4-week native-like fluency plan."
